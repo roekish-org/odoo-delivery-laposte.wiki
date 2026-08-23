@@ -12,7 +12,7 @@ fonctionnalité concernée renvoie un message clair au lieu de planter.
 
 ## Installer le module
 
-1. Copiez le dossier `delivery_laposte/` dans votre `addons_path`.
+1. Copiez le dossier `roekish_delivery_laposte/` dans votre `addons_path`.
 2. Mettez à jour la liste des applications.
 3. Installez **Delivery Carrier La Poste / Colissimo** depuis *Applications*.
 

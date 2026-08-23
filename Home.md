@@ -1,4 +1,4 @@
-# delivery_laposte
+# roekish_delivery_laposte
 
 Module Odoo 19 pour expédier avec La Poste / Colissimo : tarification,
 étiquettes, suivi et points de retrait.
