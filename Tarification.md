@@ -21,12 +21,21 @@ La zone de destination est déduite du pays :
 | EU | Union européenne + Suisse |
 | UK | Royaume-Uni |
 | INTB / INTC | International, zones B et C |
+| DGO1 | Delivengo : Union européenne + Royaume-Uni |
+| DGO2 | Delivengo : reste du monde (Suisse incluse) |
+
+Les zones `DGO1` et `DGO2` ne servent qu'aux transporteurs Delivengo, qui
+refusent par ailleurs les destinations en France et Outre-mer et les colis de
+plus de 2 kg. Un contrat Delivengo Profil tarifé sur des zones plus fines se
+modélise avec les règles Odoo ou avec un transporteur par groupe de pays
+(restriction *Pays* du transporteur).
 
 ## Éditer la grille
 
-La grille est éditable directement sur le transporteur (onglet La Poste, tableau
-des tarifs). Les données de démo contiennent les tarifs Colissimo 2026 publics.
-Remplacez-les par vos tarifs négociés.
+La grille est éditable directement sur le transporteur (onglet La Poste ou
+Delivengo, tableau des tarifs). Les données de démo contiennent les tarifs
+Colissimo 2026 publics et la grille publique Delivengo easy. Remplacez-les par
+vos tarifs négociés.
 
 Une ligne = une zone + un poids maximum + un prix. La recherche prend la
 première ligne dont le poids maximum couvre le colis.
